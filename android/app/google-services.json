@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1044524267212",
+    "project_id": "class-track-73b50",
+    "storage_bucket": "class-track-73b50.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1044524267212:android:f22831ca02575664e3f469",
+        "android_client_info": {
+          "package_name": "com.example.classtrack"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCBmNcmavAE99trfxeCXrBF4PT35zFSxhg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
